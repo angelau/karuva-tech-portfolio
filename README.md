@@ -28,6 +28,6 @@ Check out the live site here: https://karuva-tech-portfolio.vercel.app/
 └── README.md       # Project documentation
 
 👩‍💻 About the Developer
-I am a Front-End Developer based in Port Harcourt, Nigeria, transitioning from a background in culinary arts to building digital solutions. I am passionate about digital health, civic education, and creating "clean" luxury designs.
+I am a Web Developer based in Port Harcourt, Nigeria, transitioning from a background in culinary arts to building digital solutions. I am passionate about digital health, civic education, and creating "clean" luxury designs.
 
-Developed with ❤️ by Hachikaru Peace.
+Developed with ❤️ by Peace Hachikaru Amadi.
