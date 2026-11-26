@@ -2,7 +2,7 @@
 
 Welcome to the official repository for Karuva Tech, a digital agency specializing in high-end, minimalist, and responsive web experiences. 
 
-This project showcases my journey as a Front-End Developer and Digital Creator, highlighting my technical stack and commitment to clean, "calm girl" aesthetic design.
+This project showcases my journey as a Web Developer and Digital Creator, highlighting my technical stack and commitment to clean, "calm girl" aesthetic design.
 
 ## 🔗 Live Demo
 Check out the live site here: https://karuva-tech-portfolio.vercel.app/
